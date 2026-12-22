@@ -1,0 +1,48 @@
+{
+  "category": {
+    "zh": "MOS 光效",
+    "en": "MOS Light"
+  },
+  "name": {
+    "zh": "mos_深层辉光",
+    "en": "mos_deepglow"
+  },
+  "description": {
+    "zh": "物理反平方衰减多层辉光插件：基于 6–8 层 Dual-Kawase 金字塔与线性空间软拐点 HDR 阈值提取，支持纵横比拉伸、RGB 色散扩展、着色、Reinhard / ACES 色调映射、混合模式、仅辉光与 Unmult 透明通道提取。",
+    "en": "Physical inverse-square multi-octave bloom: 6-8 octave Dual-Kawase pyramid with linear-light soft-knee HDR threshold extraction, anamorphic aspect stretch, chromatic RGB radius spread, tinting, Reinhard/ACES tone mapping, blend modes, glow-only output, and unmult alpha generation."
+  },
+  "groups": {
+    "光学衰减": { "zh": "光学衰减", "en": "Optical Falloff" },
+    "着色": { "zh": "着色", "en": "Tint" },
+    "色调与合成": { "zh": "色调与合成", "en": "Tone & Composite" }
+  },
+  "params": {
+    "radius": { "name": { "zh": "辉光半径 px", "en": "Radius px" } },
+    "intensity": { "name": { "zh": "辉光强度", "en": "Intensity" } },
+    "threshold": { "name": { "zh": "阈值 %", "en": "Threshold %" } },
+    "threshold_smooth": { "name": { "zh": "阈值平滑 %", "en": "Threshold Smooth %" } },
+    "falloff_gamma": { "name": { "zh": "衰减指数", "en": "Falloff Gamma" } },
+    "aspect_ratio": { "name": { "zh": "纵横比", "en": "Aspect Ratio" } },
+    "chromatic_spread": { "name": { "zh": "色散扩展 %", "en": "Chromatic Spread %" } },
+    "tint_enable": { "name": { "zh": "启用着色", "en": "Enable Tint" } },
+    "tint_color": { "name": { "zh": "辉光颜色", "en": "Tint Color" } },
+    "tint_strength": { "name": { "zh": "着色强度 %", "en": "Tint Strength %" } },
+    "tone_map": {
+      "name": { "zh": "色调映射", "en": "Tone Map" },
+      "options": {
+        "zh": ["无 (线性 HDR)", "Reinhard", "ACES 电影"],
+        "en": ["None (HDR)", "Reinhard", "ACES"]
+      }
+    },
+    "blend_mode": {
+      "name": { "zh": "混合模式", "en": "Blend Mode" },
+      "options": {
+        "zh": ["相加 (Add)", "滤色 (Screen)", "变亮 (Lighten)"],
+        "en": ["Add", "Screen", "Lighten"]
+      }
+    },
+    "glow_only": { "name": { "zh": "仅显示辉光", "en": "Glow Only" } },
+    "unmult": { "name": { "zh": "提取透明通道 (Unmult)", "en": "Unmult" } },
+    "mix": { "name": { "zh": "总体混合 %", "en": "Mix %" } }
+  }
+}
